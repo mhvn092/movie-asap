@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MovieAsap.Api/MovieAsap.Api.csproj" />
+    <Project Path="src/MovieAsap.Application/MovieAsap.Application.csproj" />
+    <Project Path="src/MovieAsap.Domain/MovieAsap.Domain.csproj" />
+    <Project Path="src/MovieAsap.Infrastructure/MovieAsap.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MovieAsap.Api.IntegrationTests/MovieAsap.Api.IntegrationTests.csproj" />
+    <Project Path="tests/MovieAsap.Application.UnitTests/MovieAsap.Application.UnitTests.csproj" />
+    <Project Path="tests/MovieAsap.Domain.UnitTests/MovieAsap.Domain.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -17,8 +17,7 @@ public enum Genre
     Mystery = 13,
     Romance = 14,
     ScienceFiction = 15,
-    TVMovie = 16,
-    Thriller = 17,
-    War = 18,
-    Western = 19,
+    Thriller = 16,
+    War = 17,
+    Western = 18,
 }
